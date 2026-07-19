@@ -28,7 +28,7 @@ A full-stack authentication system built with React (frontend), Node.js + Expres
 
 ### Homepage
 
-![Homepage](assets/home.png)
+![Homepage](assests/home.png)
 
 ## 🛠️ Tech Stack
 
