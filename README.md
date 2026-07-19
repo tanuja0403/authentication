@@ -26,6 +26,10 @@ A full-stack authentication system built with React (frontend), Node.js + Expres
 - **Dashboard** with profile management
 - **Security Settings** and account status
 
+### Homepage
+
+![Homepage](assets/home.png)
+
 ## 🛠️ Tech Stack
 
 ### Backend
